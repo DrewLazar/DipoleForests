@@ -1,0 +1,13 @@
+data/*.csv
+data/*.rds
+data/metabric/
+*_out/
+*_out_cox/
+cox_*/
+*.rds
+*.o
+*.so
+*.log
+.Rhistory
+.RData
+.DS_Store
