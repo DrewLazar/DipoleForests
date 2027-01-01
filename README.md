@@ -86,6 +86,3 @@ Lazar, D., Maung, A. A. and Begum, M. Ensembles of node-splitting support vector
 
 Maung, A. A., Lazar, D. and Zheng, Q. (2025). Node splitting SVMs for survival trees based on an L2-regularized dipole splitting criteria. *METRON*, 83, 285–312. https://doi.org/10.1007/s40300-025-00298-7
 
-## License
-
-MIT, see `LICENSE`.
